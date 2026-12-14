@@ -1,0 +1,11 @@
+# M1 零依赖即可运行：sqlite3 / json / re / math / urllib 全部为标准库
+# 以下为可选增强，按需安装（--no-cache-dir，避免缓存写入 C 盘）
+
+# 向量索引（装了 storage.py 自动启用，不装退回内存余弦）
+# sqlite-vec>=0.1.6
+
+# 本地 embedding（bge-small-zh-v1.5，模型目录放 E 盘）
+# sentence-transformers>=2.7
+
+# 说明：抽取器与 embedding 都可用 API 方式，无需上面两个包；
+# 见 README「接真 LLM / 接真 embedding」。
